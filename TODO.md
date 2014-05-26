@@ -1,3 +1,5 @@
+- [ ] Hint for syncing with Steam after adding games
+
 - [ ] In purchase view, hide games
 
 - [ ] Hide games
