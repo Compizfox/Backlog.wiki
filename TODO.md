@@ -1,3 +1,5 @@
+- [ ] History page
+
 - [ ] Grouping per sale
 
 - [ ] Hint for syncing with Steam after adding games
