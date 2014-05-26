@@ -10,8 +10,6 @@
 
 - [ ] Steam widget
 
-- [ ] Switch to prepared statements !
-
 - [ ] Logo (favicon)
 
 - [ ] Game scope input in menu
@@ -26,14 +24,14 @@
   - [ ] Unhide games
   - [ ] Default currency
 
-- [ ] Game scopes
-  - [ ] Games not in a purchase (orphaned games)
-
 - [ ] DLC scopes
   - [x] Completed
   - [x] Uncompleted
   - [x] Game
   - [ ] Game completed, DLC uncompleted
+
+- [x] Game scopes
+  - [x] Games not in a purchase (orphaned games)
  
 - [x] Steam integration
   - [x] Game icons (from Steam?)
@@ -62,3 +60,5 @@
 - [x] Glyphicon for summary
 
 - [x] Horizontal menu dropbox active highlight
+
+- [x] Switch to prepared statements !
