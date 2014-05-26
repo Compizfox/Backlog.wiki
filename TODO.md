@@ -6,17 +6,15 @@
 
 - [ ] In purchase view, hide games
 
-- [ ] Hide games
+- [ ] Hide individual games
 
 - [ ] Steam widget
 
-- [ ] real_escape_string !
+- [ ] Switch to prepared statements !
 
 - [ ] Logo (favicon)
 
 - [ ] Game scope input in menu
-
-- [ ] Horizontal menu dropbox active highlight
 
 - [ ] Add sanitizing (lege purchases)
 
@@ -62,3 +60,5 @@
 - [x] History
 
 - [x] Glyphicon for summary
+
+- [x] Horizontal menu dropbox active highlight
