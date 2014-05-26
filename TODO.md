@@ -1,3 +1,5 @@
+- [ ] Grouping per sale
+
 - [ ] Hint for syncing with Steam after adding games
 
 - [ ] In purchase view, hide games
