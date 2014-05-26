@@ -1,3 +1,5 @@
+- [ ] In purchase view, hide games
+
 - [ ] Hide games
 
 - [ ] Steam widget
