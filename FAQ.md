@@ -28,6 +28,10 @@ Also, the _import games from Steam_ feature will not add a game from Steam if an
 
 First, import all the games from Steam. This populates the game database with all your games (on Steam), which will be orphaned for now. To add them to purchases, add new purchases with those games. As you type, you will get autocorrect suggestions for the orphaned games.
 
-**Help! It doesn't work well on my phone!**
+**Help! On my phone, the design breaks!**
 
-I know. Backlog doesn't scale well on screens <1000px wide, but there's no easy way to fix this without rebuilding the whole app from scratch. I used as much responsive design as I could (and Bootstrap certainly helps that!), but at a certain point the content (the tables, primarily) don't fit anymore. That's just the way it is.
+I know. Backlog doesn't scale well on viewports <1000px wide, but there's no easy way to fix this without rebuilding the whole thing from scratch and making a mobile version. I used as much responsive design as I could (and Bootstrap certainly helps that!), but at a certain point the content (the tables, primarily) don't fit anymore. That's just the way it is.
+
+**I use IE7 and ...**
+
+No.
