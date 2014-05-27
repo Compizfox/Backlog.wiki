@@ -23,3 +23,7 @@ Orphaned games are games which aren't linked to a a purchase.
 
 Edit the game, change the name to your liking and check the option _Don't automatically overwrite appid_. This way the appid is 'locked' and won't be overwritten by syncing with Steam.
 Also, the _import games from Steam_ feature will not add a game from Steam if another game with that appid already exists in the database.
+
+**How can I make sure I enter the names of the games exactly like they are in Steam, so they will be linked?**
+
+First, import all the games from Steam. This populates the game database with all your games (on Steam), which will be orphaned for now. To add them to purchases, add new purchases with those games. As you type, you will get autocorrect suggestions for the orphaned games.
