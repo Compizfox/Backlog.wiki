@@ -1,24 +1,21 @@
-- [ ] Grouping per sale
+- [ ] Grouping per sale (note)
 
 - [ ] Hint for syncing with Steam after adding games
-
-- [ ] In purchase view, hide games
-
-- [ ] Hide individual games
 
 - [ ] Logo (favicon)
 
 - [ ] Game scope input in menu
 
-- [ ] Add sanitizing (lege purchases)
+- [ ] Add sanitizing (empty purchases)
 
 - [ ] Searchbox
 
 - [ ] Settings
   - [ ] Statuses
   - [ ] Truncate database
-  - [ ] Unhide games
+  - [x] Unhide games
   - [ ] Default currency
+  - [ ] In purchase view, don't show games
 
 - [ ] DLC scopes
   - [x] Completed
@@ -62,3 +59,5 @@
 - [x] History page
 
 - [x] Steam widget
+
+- [x] Hide individual games
