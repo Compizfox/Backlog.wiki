@@ -1,5 +1,3 @@
-- [ ] History page
-
 - [ ] Grouping per sale
 
 - [ ] Hint for syncing with Steam after adding games
@@ -7,8 +5,6 @@
 - [ ] In purchase view, hide games
 
 - [ ] Hide individual games
-
-- [ ] Steam widget
 
 - [ ] Logo (favicon)
 
@@ -62,3 +58,7 @@
 - [x] Horizontal menu dropbox active highlight
 
 - [x] Switch to prepared statements !
+
+- [x] History page
+
+- [x] Steam widget
