@@ -28,6 +28,10 @@ Also, the _import games from Steam_ feature will not add a game from Steam if an
 
 First, import all the games from Steam. This populates the game database with all your games (on Steam), which will be orphaned for now. To add them to purchases, add new purchases with those games. As you type, you will get autocorrect suggestions for the orphaned games.
 
+**The Steam import added a lot of bogus games (betas, demos, Source SDK) that I don't want in my database, but they keep coming back every time I do a Steam import. What can I do with them?**
+
+You can hide them. This way, they're not shown.
+
 **Help! On my phone, the design breaks!**
 
 I know. Backlog doesn't scale well on viewports <1000px wide, but there's no easy way to fix this without rebuilding the whole thing from scratch and making a mobile version. I used as much responsive design as I could (and Bootstrap certainly helps that!), but at a certain point the content (the tables, primarily) don't fit anymore. That's just the way it is.
