@@ -10,3 +10,11 @@ Another, obvious reason is that Backloggery and SteamCompletionist are websites 
 **How do I add DLC for a game I already have?**
 
 Just add the game a second time and add the DLC. It will not make a duplicate of the game, but will instead link the existing game to the new purchase (and DLC).
+
+**Do I really need to manually add every purchase I made?**
+
+No, you don't have to. You could just automagically let Backlog import all your games from Steam and not use the purchase system at all. The drawback of this is that you can't use Backlog to manage and keep a record of your purchase history this way.
+
+**What are _orphaned games_?**
+
+Orphaned games are games which aren't linked to a a purchase.
