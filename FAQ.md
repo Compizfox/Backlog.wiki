@@ -28,7 +28,7 @@ Also, the _import games from Steam_ feature will not add a game from Steam if an
 
 First, import all the games from Steam. This populates the game database with all your games (on Steam), which will be orphaned for now. To add them to purchases, add new purchases with those games. As you type, you will get autocorrect suggestions for the orphaned games.
 
-**The Steam import added a lot of bogus games (betas, demos, Source SDK) that I don't want in my database, but they keep coming back every time I do a Steam import. What can I do with them?**
+**The Steam import added a lot of bogus games (betas, demos, free2play games, Source SDK) that I don't want in my database, but they keep coming back every time I do a Steam import. What can I do with them?**
 
 You can hide them. This way, they're not shown.
 
