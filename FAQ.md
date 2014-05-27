@@ -5,7 +5,7 @@ I made Backlog because I wasn't satisfied with existing software/sites. I really
 Another thing that bothered me is that Backloggery and SteamCompletionist don't have any way to add DLC.
 I think SteamCompletionist is a really nice website because of the great Steam integration, but it only works for Steam.
 
-Another, obvious reason is that Backloggery and SteamCompletionist are websites on which you make an account to use it. Backlog on the other hand, is a webapp intended to be self-hosted (for now). You can decide for yourself if you consider this a pro or a con. 
+Another, obvious reason is that Backloggery and SteamCompletionist are websites on which you make an account to use it. Backlog on the other hand, is a webapp intended to be self-hosted (for now). You can decide for yourself if you consider this as a pro or a con. 
 
 **How do I add DLC for a game I already have?**
 
