@@ -27,3 +27,7 @@ Also, the _import games from Steam_ feature will not add a game from Steam if an
 **How can I make sure I enter the names of the games exactly like they are in Steam, so they will be linked?**
 
 First, import all the games from Steam. This populates the game database with all your games (on Steam), which will be orphaned for now. To add them to purchases, add new purchases with those games. As you type, you will get autocorrect suggestions for the orphaned games.
+
+**Help! It doesn't work well on my phone!**
+
+I know. Backlog doesn't scale well on screens <1000px wide, but there's no easy way to fix this without rebuilding the whole app from scratch. I used as much responsive design as I could (and Bootstrap certainly helps that!), but at a certain point the content (the tables, primarily) don't fit anymore. That's just the way it is.
