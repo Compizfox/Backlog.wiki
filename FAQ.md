@@ -18,3 +18,8 @@ No, you don't have to. You could just automagically let Backlog import all your 
 **What are _orphaned games_?**
 
 Orphaned games are games which aren't linked to a a purchase.
+
+**How do I change the name of a game without breaking the link with Steam?**
+
+Edit the game, change the name to your liking and check the option _Don't automatically overwrite appid_. This way the appid is 'locked' and won't be overwritten by syncing with Steam.
+Also, the _import games from Steam_ feature will not add a game from Steam if another game with that appid already exists in the database.
