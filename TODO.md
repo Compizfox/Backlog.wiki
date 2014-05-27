@@ -1,3 +1,7 @@
+- [ ] _now_ button for date in add page
+
+- [ ] Date for history
+
 - [ ] Grouping per sale (note)
 
 - [ ] Hint for syncing with Steam after adding games
