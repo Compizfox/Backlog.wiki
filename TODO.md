@@ -3,8 +3,6 @@
 # Important features/enhancements
 - [ ] Searchbox
 
-- [ ] _now_ button for date in add page
-
 # Unimportant features/enhancements
 - [ ] Grouping per sale (note)
 
@@ -71,3 +69,5 @@
 - [x] Hint for syncing with Steam after adding games
 
 - [x] Date for history
+
+- [x] _now_ button for date in add page
