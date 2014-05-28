@@ -3,8 +3,6 @@
 # Important features/enhancements
 - [ ] Searchbox
 
-- [ ] Date for history
-
 - [ ] _now_ button for date in add page
 
 # Unimportant features/enhancements
@@ -71,3 +69,5 @@
 - [x] Hide individual games
 
 - [x] Hint for syncing with Steam after adding games
+
+- [x] Date for history
