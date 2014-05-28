@@ -1,10 +1,16 @@
-- [ ] _now_ button for date in add page
+# Bugs
+
+# Important features/enhancements
+- [ ] Searchbox
+
+- [ ] Hint for syncing with Steam after adding games
 
 - [ ] Date for history
 
-- [ ] Grouping per sale (note)
+- [ ] _now_ button for date in add page
 
-- [ ] Hint for syncing with Steam after adding games
+# Unimportant features/enhancements
+- [ ] Grouping per sale (note)
 
 - [ ] Logo (favicon)
 
@@ -12,11 +18,9 @@
 
 - [ ] Add sanitizing (empty purchases)
 
-- [ ] Searchbox
-
 - [ ] Settings
-  - [ ] Statuses
-  - [ ] Truncate database
+  - [x] Statuses
+  - [x] Truncate database
   - [x] Unhide games
   - [ ] Default currency
   - [ ] In purchase view, don't show games
@@ -26,6 +30,8 @@
   - [x] Uncompleted
   - [x] Game
   - [ ] Game completed, DLC uncompleted
+
+# Done
 
 - [x] Game scopes
   - [x] Games not in a purchase (orphaned games)
