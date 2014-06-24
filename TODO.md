@@ -2,6 +2,7 @@
 
 # Important features/enhancements
 - [ ] Searchbox
+- [ ] Better DLC <--> purchase system
 
 # Unimportant features/enhancements
 - [ ] Grouping per sale (note)
