@@ -1,6 +1,6 @@
 **How is this different from Backloggery or SteamCompletionist?**
 
-I made Backlog because I wasn't satisfied with existing software/sites. I really like to group my games in purchases, because I buy quite a lot of indie bundles. This way I can not only manage my backlog of games, but also my purchase history. Backloggery and SteamCompletionist both don't have this feature.
+I made Backlog because I wasn't satisfied with existing software/sites. I really like to group my games in purchases, because I buy quite a lot of indie bundles. This way I can not only manage my backlog of games, but also my purchase history. Both Backloggery and SteamCompletionist lack this feature.
 
 Another thing that bothered me is that Backloggery and SteamCompletionist don't have any way to add DLC.
 I think SteamCompletionist is a really nice website because of the great Steam integration, but it only works for Steam.
