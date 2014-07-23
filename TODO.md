@@ -5,6 +5,8 @@
 - [ ] Better DLC <--> purchase system
 
 # Unimportant features/enhancements
+- [ ] Completed games over time graph
+
 - [ ] Grouping per sale (note)
 
 - [ ] Logo (favicon)
