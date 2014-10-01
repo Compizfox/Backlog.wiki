@@ -2,7 +2,6 @@
 
 # Important features/enhancements
 - [ ] Searchbox
-- [ ] Better DLC <--> purchase system
 
 # Unimportant features/enhancements
 - [ ] Completed games over time graph
@@ -74,3 +73,5 @@
 - [x] Date for history
 
 - [x] _now_ button for date in add page
+
+- [x] Better DLC <--> purchase system
