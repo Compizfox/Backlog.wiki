@@ -7,7 +7,7 @@ I think SteamCompletionist is a really nice website because of the great Steam i
 
 Another, obvious reason is that Backloggery and SteamCompletionist are websites on which you make an account to use it. Backlog on the other hand, is a webapp intended to be self-hosted (for now). You can decide for yourself if you consider this as a pro or a con. 
 
-**How do I add DLC for a game I already have?**
+**How do I add DLC for a game I already have? (Backlog 0.2.x only)**
 
 Just add the game a second time and add the DLC. It will not make a duplicate of the game, but will instead link the existing game to the new purchase (and DLC).
 
