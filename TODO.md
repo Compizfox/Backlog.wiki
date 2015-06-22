@@ -1,11 +1,8 @@
 # Bugs
 
 # Important features/enhancements
-- [ ] Searchbox
 
 # Unimportant features/enhancements
-- [ ] Completed games over time graph
-
 - [ ] Grouping per sale (note)
 
 - [ ] Logo (favicon)
@@ -75,3 +72,7 @@
 - [x] _now_ button for date in add page
 
 - [x] Better DLC <--> purchase system
+
+- [x] Searchbox
+
+- [x] Completed games over time graph
